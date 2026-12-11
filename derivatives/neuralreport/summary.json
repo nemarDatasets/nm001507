@@ -1,0 +1,8 @@
+{
+  "qc_passed": true,
+  "dataset_title": "A Ternary Hybrid EEG-NIRS Brain-Computer Interface for the Classification of Brain Activation Patterns during Mental Arithmetic, Motor Imagery, and Idle State",
+  "modality": "nirs",
+  "n_subjects": 18,
+  "n_recordings": 18,
+  "recording_hours": 14.107333
+}

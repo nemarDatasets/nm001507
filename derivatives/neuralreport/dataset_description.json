@@ -1,0 +1,5 @@
+{
+  "Name": "NeuralReport QC: A Ternary Hybrid EEG-NIRS Brain-Computer Interface for the Classification of Brain Activation Patterns during Mental Arithmetic, Motor Imagery, and Idle State",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "derivative"
+}
