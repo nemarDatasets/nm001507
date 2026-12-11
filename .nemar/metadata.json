@@ -1,0 +1,82 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Jaeyoung Shin": {},
+    "Jinuk Kwon": {},
+    "Chang-Hwan Im": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.9198932.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.3389/fninf.2018.00005",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001507",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001507",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "National Research Foundation of Korea",
+      "award_number": "2015M3C7A1031969"
+    },
+    {
+      "funder_name": "National Research Foundation of Korea",
+      "award_number": "2017R1A6A3A01003543"
+    }
+  ],
+  "title": "A Ternary Hybrid EEG-NIRS Brain-Computer Interface for the Classification of Brain Activation Patterns during Mental Arithmetic, Motor Imagery, and Idle State",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "172 MB (19 files)"
+  ],
+  "formats": [
+    ".html",
+    ".json",
+    ".md",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "BIDS-NIRS (SNIRF) conversion of the fNIRS recordings from 18 participants who performed mental arithmetic, motor imagery, and idle-state tasks in a ternary hybrid EEG-NIRS brain-computer interface study. The release contains oxygenated and deoxygenated haemoglobin concentration changes, with a total of about 14.1 hours of recordings. It supports research on the classification of brain activation patterns for hybrid BCIs.",
+  "methods_description": "NIRS optical densities were converted to hemodynamic variations (ΔHbO and ΔHbR) following Matcher et al. (1995). The released files contain concentration changes only, with no measured light intensities. This copy converts the released values to SNIRF unchanged.",
+  "keywords": [
+    {
+      "term": "NIRS"
+    },
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "mental arithmetic"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "hybrid BCI"
+    }
+  ],
+  "source_hash": "e6af04048ff1e1436e4bfdc1e20003556891b03a4dc281a5e9061028e99e0f38"
+}
