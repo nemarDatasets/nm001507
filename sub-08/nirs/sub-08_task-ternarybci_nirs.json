@@ -1,0 +1,57 @@
+{
+  "TaskName": "ternarybci",
+  "SamplingFrequency": 13.3333,
+  "NIRSChannelCount": 32,
+  "NIRSSourceOptodeCount": 18,
+  "NIRSDetectorOptodeCount": 18,
+  "RecordingDuration": 2829.23,
+  "RecordingType": "continuous",
+  "Manufacturer": "Shimadzu",
+  "ManufacturersModelName": "LIGHTNIRS",
+  "FactsProvenance": {
+    "wavelengths": {
+      "Value": [
+        780,
+        805,
+        830
+      ],
+      "Confidence": "paper",
+      "Source": "https://doi.org/10.3389/fninf.2018.00005 (Materials and methods > Preprocessing)",
+      "Quote": "ΔOD is the change in the detected OD at the wavelength provided in the subscript (780, 805, or 830 nm)",
+      "Note": "files hold HbO/HbR only; the wavelengths fill the SNIRF probe"
+    },
+    "sampling_frequency": {
+      "Value": 13.333333333333334,
+      "Confidence": "stated",
+      "Source": "every subject_XX.mat: nfo.fs and dat.fs",
+      "Quote": "nfo.fs 13.333333333333334",
+      "Note": "paper: 'NIRS data were collected using a portable NIRS system (LIGHTNIRS; Shimadzu Corp.; Kyoto, Japan) at a sampling rate of 13.3 Hz'"
+    },
+    "device": {
+      "Value": "Shimadzu LIGHTNIRS",
+      "Confidence": "paper",
+      "Source": "https://doi.org/10.3389/fninf.2018.00005 (Materials and methods > Apparatus)",
+      "Quote": "NIRS data were collected using a portable NIRS system (LIGHTNIRS; Shimadzu Corp.; Kyoto, Japan) at a sampling rate of 13.3 Hz. Six sources and six detectors were placed on the forehead over the PFC. There were 16 NIRS channels in total."
+    },
+    "channel_kinds": {
+      "Value": "HbO (labels Ch<k>oxy) and HbR (labels Ch<k>deoxy); one MATLAB variable ch<i> per label in nfo.clab order",
+      "Confidence": "stated",
+      "Source": "every subject_XX.mat: nfo.clab, dat.signal",
+      "Quote": "dat.signal 'NIRS (oxy, deoxy)'; nfo.clab ['Ch1oxy', ..., 'Ch18oxy', 'Ch1deoxy', ..., 'Ch18deoxy']"
+    },
+    "hb_unit": {
+      "Value": "mmol/L",
+      "Confidence": "stated",
+      "Source": "every subject_XX.mat: dat.yUnit",
+      "Quote": "dat.yUnit 'mmol/L'",
+      "Note": "the paper converts ODs with the three-wavelength Matcher et al. (1995) formula; for LIGHTNIRS that formula usually gives mM*cm (the same group's LIGHTNIRS release figshare 9783755 states yUnit 'mM*cm', with values of the same magnitude). Converted as stated; see known gaps"
+    },
+    "layout": {
+      "Value": "BBCI toolbox MATLAB export: variables ch1..chN (one continuous vector per channel label), mrk (time ms, y one-hot, className), mnt (positions NaN), nfo (fs, clab, T)",
+      "Confidence": "stated",
+      "Source": "release zip NIRS data_Shin et al. (fninf 2009).zip, matdata/subject_01..18.mat (inspected in Job g3c-f9198932-insp2)",
+      "Quote": "subject_01.mat: 32 vectors ch1..ch32 of 37830 samples; nfo.T 37830; mrk.time (90,) ms; mrk.className ['Mental Arithmetic', 'Motor Imagery', 'Idle State']"
+    }
+  },
+  "SNIRFContainerNotes": "Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered."
+}

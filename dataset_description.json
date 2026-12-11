@@ -1,0 +1,44 @@
+{
+  "Name": "A Ternary Hybrid EEG-NIRS Brain-Computer Interface for the Classification of Brain Activation Patterns during Mental Arithmetic, Motor Imagery, and Idle State",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Jaeyoung Shin",
+    "Jinuk Kwon",
+    "Chang-Hwan Im"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.6084/m9.figshare.9198932.v1",
+    "https://figshare.com/articles/dataset/A_Ternary_Hybrid_EEG-NIRS_Brain-Computer_Interface_for_the_Classification_of_Brain_Activation_Patterns_during_Mental_Arithmetic_Motor_Imagery_and_Idle_State/9198932",
+    "https://doi.org/10.3389/fninf.2018.00005"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Depositor processing (as released)",
+      "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. The associated paper (text copy in sourcedata/paper/10.3389_fninf.2018.00005.txt) says: \"For NIRS, the detected optical densities (ODs) were converted to hemodynamic variations (concentration change in reduced hemoglobin ΔHbR and concentration change in oxidized hemoglobin ΔHbO) using the following formula (Matcher et al., 1995) [...]\" Whether further processing steps described in the paper (for example filtering, detrending or motion correction) were applied to the released files is not stated by the source, unless noted elsewhere in this README. Source format as read by the converter: signal tables."
+    },
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "a4118ef952",
+      "CodeURL": "https://github.com/nemarDatasets/nm000881/tree/main/code",
+      "Description": "Conversion of the public release to BIDS-NIRS"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://figshare.com/articles/dataset/A_Ternary_Hybrid_EEG-NIRS_Brain-Computer_Interface_for_the_Classification_of_Brain_Activation_Patterns_during_Mental_Arithmetic_Motor_Imagery_and_Idle_State/9198932",
+      "DOI": "10.6084/m9.figshare.9198932.v1",
+      "Version": "1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite \"A Ternary Hybrid EEG-NIRS Brain-Computer Interface for the Classification of Brain Activation Patterns during Mental Arithmetic, Motor Imagery, and Idle State\" (https://figshare.com/articles/dataset/A_Ternary_Hybrid_EEG-NIRS_Brain-Computer_Interface_for_the_Classification_of_Brain_Activation_Patterns_during_Mental_Arithmetic_Motor_Imagery_and_Idle_State/9198932) and the associated study (https://doi.org/10.3389/fninf.2018.00005).",
+  "EthicsApprovals": [
+    "The experiment was conducted with approval from the Institutional Review Board committee of Hanyang University"
+  ],
+  "Funding": [
+    "National Research Foundation of Korea, 2015M3C7A1031969",
+    "National Research Foundation of Korea, 2017R1A6A3A01003543"
+  ],
+  "Version": "1.0.0"
+}
