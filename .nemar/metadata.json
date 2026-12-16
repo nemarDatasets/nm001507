@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A Ternary Hybrid EEG-NIRS Brain-Computer Interface for the Classification of Brain Activation Patterns during Mental Arithmetic, Motor Imagery, and Idle State",
-  "description": "A BIDS-NIRS (SNIRF) conversion of fNIRS recordings from 18 participants performing mental arithmetic, motor imagery, and idle-state tasks, originally collected for a ternary hybrid EEG-NIRS brain-computer interface. The release contains oxygenated and deoxygenated haemoglobin concentration changes, converted unchanged from the public figshare deposit. It supports research on multi-class BCI classification of brain activation patterns.",
-  "methods_description": "NIRS optical densities were converted to hemodynamic variations (ΔHbO and ΔHbR) in the original study. This copy converts the released concentration-change values to SNIRF without further processing. Participants performed mental arithmetic, motor imagery, and idle-state BCI sessions.",
+  "description": "BIDS-NIRS (SNIRF) conversion of fNIRS recordings from 18 participants performing mental arithmetic, motor imagery, and idle-state tasks for a ternary hybrid EEG-NIRS brain-computer interface. The release contains oxygenated and deoxygenated haemoglobin concentration changes, converted unchanged from the public figshare deposit. It supports the classification of brain activation patterns across the three mental states.",
+  "methods_description": "NIRS data were released as HbO and HbR concentration changes, derived from detected optical densities. The data were recorded during mental arithmetic, motor imagery, and idle-state BCI sessions with 18 participants, and were converted to SNIRF/BIDS-NIRS without altering the released values.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -19,10 +19,7 @@
       "term": "EEG"
     },
     {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "term": "brain-computer interface"
     },
     {
       "term": "mental arithmetic"
@@ -32,6 +29,11 @@
     },
     {
       "term": "hybrid BCI"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     }
   ],
   "related_identifiers": [
@@ -79,7 +81,8 @@
     ".json",
     ".md",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "deef8c721cc3da8cedea1c31681be426a84ae75c45183764a1df7b91bad01f6e"
+  "source_hash": "42fbbd986793a410805d1ca03dad5692311a3d33083e1c7046a9d90b552e61da"
 }
