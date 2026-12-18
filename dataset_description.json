@@ -16,7 +16,7 @@
   "GeneratedBy": [
     {
       "Name": "Depositor processing (as released)",
-      "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. The associated paper (text copy in sourcedata/paper/10.3389_fninf.2018.00005.txt) says: \"For NIRS, the detected optical densities (ODs) were converted to hemodynamic variations (concentration change in reduced hemoglobin \u0394HbR and concentration change in oxidized hemoglobin \u0394HbO) using the following formula (Matcher et al., 1995) [...]\" Whether further processing steps described in the paper (for example filtering, detrending or motion correction) were applied to the released files is not stated by the source, unless noted elsewhere in this README. Source format as read by the converter: signal tables."
+      "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. The associated paper (text copy in sourcedata/paper/10.3389_fninf.2018.00005.txt) says: \"For NIRS, the detected optical densities (ODs) were converted to hemodynamic variations (concentration change in reduced hemoglobin ΔHbR and concentration change in oxidized hemoglobin ΔHbO) using the following formula (Matcher et al., 1995) [...]\" Whether further processing steps described in the paper (for example filtering, detrending or motion correction) were applied to the released files is not stated by the source, unless noted elsewhere in this README. Source format as read by the converter: signal tables."
     },
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
@@ -40,5 +40,6 @@
     "National Research Foundation of Korea, 2015M3C7A1031969",
     "National Research Foundation of Korea, 2017R1A6A3A01003543"
   ],
-  "Version": "1.0.2"
+  "Version": "1.0.2",
+  "DatasetDOI": "10.82901/nemar.nm001507"
 }
